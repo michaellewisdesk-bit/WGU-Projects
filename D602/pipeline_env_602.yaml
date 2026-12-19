@@ -1,0 +1,21 @@
+name: pipeline_env
+python: "3.13.13"
+
+build_dependencies:
+  - pip
+  - setuptools
+  - wheel
+dependencies:
+  - nbformat
+  - os
+  - warnings
+  - pandas
+  - numpy
+  - logging
+  - datetime
+  - seaborn
+  - matplotlib
+  - sklearn
+  - mlflow
+  - pickle
+  - json
